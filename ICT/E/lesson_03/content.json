@@ -1,0 +1,576 @@
+{
+  "meta": {
+    "lesson_no": 3,
+    "level": "Elementary",
+    "section": "Information and Communication Technology",
+    "prepared_by": "Colombo Language School"
+  },
+  "activity_1": {
+    "type": "PRONUNCIATION",
+    "focus": "Short /æ/",
+    "instructions": {
+      "activity_a": {
+        "text": "Listen.\nසවන් දෙන්න.\nகேளுங்கள்.",
+        "audio": "assets/audio/a_2_i_b.mp3"
+      },
+      "activity_b": {
+        "text": "Listen and repeat.\nසවන් දී වචන නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+        "audio": "assets/audio/a_2_i_c.mp3"
+      },
+      "activity_c": {
+        "text": "Listen.\nසවන් දෙන්න.\nகேளுங்கள்.",
+        "audio": "assets/audio/a_2_i_b.mp3"
+      },
+      "activity_d": {
+        "text": "Listen and repeat.\nසවන් දී වාක්‍ය නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+        "audio": "assets/audio/a_2_i_c.mp3"
+      },
+      "activity_e": {
+        "text": "Read along.\nපිටපත සමඟ කියවන්න.\nஒரே நேரத்தில் வாசியுங்கள்.",
+        "audio": "assets/audio/a_2_i_d.mp3"
+      }
+    },
+    "content": [
+      {
+        "id": "p_1",
+        "word_text": "'a'pp",
+        "word_audio": "assets/audio/a_1_p_1_a.mp3",
+        "sentence_text": "He is opening the 'a'pp now.",
+        "sentence_audio": "assets/audio/a_1_p_1_b.mp3",
+        "image": "assets/img/a_1_p_1.png"
+      },
+      {
+        "id": "p_2",
+        "word_text": "sc'a'nner",
+        "word_audio": "assets/audio/a_1_p_2_a.mp3",
+        "sentence_text": "Use the sc'a'nner for the file.",
+        "sentence_audio": "assets/audio/a_1_p_2_b.mp3",
+        "image": "assets/img/a_1_p_2.png"
+      },
+      {
+        "id": "p_3",
+        "word_text": "t'a'blet",
+        "word_audio": "assets/audio/a_1_p_3_a.mp3",
+        "sentence_text": "The t'a'blet is on the desk.",
+        "sentence_audio": "assets/audio/a_1_p_3_b.mp3",
+        "image": "assets/img/a_1_p_3.png"
+      },
+      {
+        "id": "p_4",
+        "word_text": "b'a'ckup",
+        "word_audio": "assets/audio/a_1_p_4_a.mp3",
+        "sentence_text": "They are b'a'cking up the data.",
+        "sentence_audio": "assets/audio/a_1_p_4_b.mp3",
+        "image": "assets/img/a_1_p_4.png"
+      }
+    ]
+  },
+  "activity_2": {
+    "type": "SBS",
+    "focus": "Present Continuous Tense",
+    "instructions": {
+      "example": {
+        "text": "Listen to the model dialogues.\n ආදර්ශ සංවාදවලට සවන් දෙන්න.\nமாதிரி உரையாடல்களை கேளுங்கள்.",
+        "audio": "assets/audio/a_2_i_ex.mp3"
+      },
+      "activity_a": {
+        "text": "Match the words with the pictures.\nපින්තූර සමඟ වචන ගලපන්න.\nசொற்களைப் படங்களுடன் பொருத்துங்கள்.",
+        "audio": "assets/audio/a_2_i_a.mp3"
+      },
+      "activity_b": {
+        "text": "Listen.\nகேளுங்கள்.\nසවන් දෙන්න.",
+        "audio": "assets/audio/a_2_i_b.mp3"
+      },
+      "activity_c": {
+        "text": "Listen and repeat.\nසවන් දී වාක්‍ය නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+        "audio": "assets/audio/a_2_i_c.mp3"
+      },
+      "activity_d": {
+        "text": "Read along.\nපිටපත සමඟ කියවන්න.\nஒரே நேரத்தில் வாசியுங்கள்.",
+        "audio": "assets/audio/a_2_i_d.mp3"
+      },
+      "activity_e": {
+        "text": "Listen to each question, use the pause to answer it, then compare your response with the model answer.\nසෑම ප්‍රශ්නයකටම සවන් දෙන්න, පිළිතුරු දීමට විරාමය භාවිතා කරන්න, ඉන්පසු ඔබේ පිළිතුර ආදර්ශ පිළිතුර සමඟ සසඳන්න.\nஒவ்வொரு கேள்வியையும் கவனமாகக் கேட்டு, இடைநிறுத்தத்தின் போது பதிலளிக்கவும், அதன் பிறகு உங்கள் பதிலை மாதிரிப் பதிலுடன் ஒப்பிட்டுப் பார்க்கவும்.",
+        "audio": "assets/audio/a_2_i_e.mp3"
+      }
+    },
+    "example_dialogues": [
+      {
+        "id": "e_1",
+        "img": "assets/img/a_2_ex_1.png",
+        "text_a": "What are you doing?",
+        "text_b": "I am cleaning my workstation.",
+        "audio_a": "assets/audio/a_2_ex_1_a.mp3",
+        "audio_b": "assets/audio/a_2_ex_1_b.mp3"
+      },
+      {
+        "id": "e_2",
+        "img": "assets/img/a_2_ex_2.png",
+        "text_a": "What are Mary and Ravi doing?",
+        "text_b": "They are talking.",
+        "audio_a": "assets/audio/a_2_ex_2_a.mp3",
+        "audio_b": "assets/audio/a_2_ex_2_b.mp3"
+      },
+      {
+        "id": "e_3",
+        "img": "assets/img/a_2_ex_3.png",
+        "text_a": "What is Amita doing?",
+        "text_b": "She is sleeping.",
+        "audio_a": "assets/audio/a_2_ex_3_a.mp3",
+        "audio_b": "assets/audio/a_2_ex_3_b.mp3"
+      },
+      {
+        "id": "e_3",
+        "img": "assets/img/a_2_ex_4.png",
+        "text_a": "What is John doing?",
+        "text_b": "He is arranging the tools.",
+        "audio_a": "assets/audio/a_2_ex_4_a.mp3",
+        "audio_b": "assets/audio/a_2_ex_4_b.mp3"
+      }
+    ],
+    "dialogues": [
+      {
+        "id": "d_2",
+        "img": "assets/img/a_2_d_2.png",
+        "text_a": "What are you doing?",
+        "text_b": "I am scanning documents.",
+        "audio_a": "assets/audio/a_2_d_2_a.mp3",
+        "audio_b": "assets/audio/a_2_d_2_b.mp3",
+        "keyword": "documents"
+      },
+      {
+        "id": "d_1",
+        "img": "assets/img/a_2_d_1.png",
+        "text_a": "What is the technician doing?",
+        "text_b": " He is resetting old routers.",
+        "audio_a": "assets/audio/a_2_d_1_a.mp3",
+        "audio_b": "assets/audio/a_2_d_1_b.mp3",
+        "keyword": "old routers"
+      },
+      {
+        "id": "d_3",
+        "img": "assets/img/a_2_d_3.png",
+        "text_a": "What is the chief technician doing?",
+        "text_b": "He is checking  warranty cards for new computers.",
+        "audio_a": "assets/audio/a_2_d_3_a.mp3",
+        "audio_b": "assets/audio/a_2_d_3_b.mp3",
+        "keyword": "warranty cards"
+      },
+      {
+        "id": "d_4",
+        "img": "assets/img/a_2_d_4.png",
+        "text_a": "What is the safety inspector doing?",
+        "text_b": "He is reading safety reports.",
+        "audio_a": "assets/audio/a_2_d_4_a.mp3",
+        "audio_b": "assets/audio/a_2_d_4_b.mp3",
+        "keyword": "safety reports"
+      },
+      {
+        "id": "d_5",
+        "img": "assets/img/a_2_d_5.png",
+        "text_a": "What are you and the technician doing?",
+        "text_b": "We are connecting HP printers to the computers.",
+        "audio_a": "assets/audio/a_2_d_5_a.mp3",
+        "audio_b": "assets/audio/a_2_d_5_b.mp3",
+        "keyword": "HP printers"
+      },
+      {
+        "id": "d_6",
+        "img": "assets/img/a_2_d_6.png",
+        "text_a": " What are they doing?",
+        "text_b": "They are calibrating monitors.",
+        "audio_a": "assets/audio/a_2_d_6_a.mp3",
+        "audio_b": "assets/audio/a_2_d_6_b.mp3",
+        "keyword": "monitors"
+      }
+    ]
+  },
+  "activity_3": {
+    "type": "ACTIVITY-2",
+    "instructions": {
+      "activity_a": {
+        "text": "Match the times with the clocks.\nවේලාවන් ඔරලෝසු සමඟ ගළපන්න.\nநேரங்களை மணிக்கடிகாரங்களுடன் பொருத்துங்கள்.",
+        "audio": "assets/audio/a_3_i_c.mp3"
+      },
+      "activity_b": {
+        "text": "Listen.\nகேளுங்கள்.\nසවන් දෙන්න.",
+        "audio": "assets/audio/a_2_i_b.mp3"
+      },
+      "activity_c": {
+        "text": "Listen and repeat.\nසවන් දී වාක්‍ය නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+        "audio": "assets/audio/a_2_i_c.mp3"
+      }
+    },
+    "content": {
+      "activity_c": [
+        {
+          "id": "a_3_a_1",
+          "text_a": "It is ten past four. ( 4:10)",
+          "text_b": "It is ten past six. (6:10)",
+          "text_c": "It is ten past ten. (10:10)",
+          "audio_a": "assets/audio/a_3_t_1_a.mp3",
+          "audio_b": "assets/audio/a_3_t_1_b.mp3",
+          "audio_c": "assets/audio/a_3_t_1_c.mp3"
+        },
+        {
+          "id": "a_3_a_2",
+          "text_a": "It is quarter past four. ( 4:15)",
+          "text_b": "It is quarter past six. (6:15)",
+          "text_c": "It is quarter past ten. (10:15)",
+          "audio_a": "assets/audio/a_3_t_2_a.mp3",
+          "audio_b": "assets/audio/a_3_t_2_b.mp3",
+          "audio_c": "assets/audio/a_3_t_2_c.mp3"
+        },
+        {
+          "id": "a_3_a_3",
+          "text_a": "It is half past four. (4:30)",
+          "text_b": "It is half past six. (6:30)",
+          "text_c": "It is half past ten. (10:30)",
+          "audio_a": "assets/audio/a_3_t_3_a.mp3",
+          "audio_b": "assets/audio/a_3_t_3_b.mp3",
+          "audio_c": "assets/audio/a_3_t_3_c.mp3"
+        },
+        {
+          "id": "a_3_a_4",
+          "text_a": "It is twenty-five to five. (4:35)",
+          "text_b": "It is twenty-five to seven. (6:35)",
+          "text_c": "It is twenty-five to eleven. (10:35)",
+          "audio_a": "assets/audio/a_3_t_4_a.mp3",
+          "audio_b": "assets/audio/a_3_t_4_b.mp3",
+          "audio_c": "assets/audio/a_3_t_4_c.mp3"
+        },
+        {
+          "id": "a_3_a_5",
+          "text_a": "It is quarter to five. (4:45)",
+          "text_b": "It is quarter to seven. (6:45)",
+          "text_c": "It is quarter to eleven. (10:45)",
+          "audio_a": "assets/audio/a_3_t_5_a.mp3",
+          "audio_b": "assets/audio/a_3_t_5_b.mp3",
+          "audio_c": "assets/audio/a_3_t_5_c.mp3"
+        }
+      ],
+      "activity_b": [
+        {
+          "id": "a_3_b_1",
+          "text_a": "It is ten past four. ( 4:10)",
+          "text_b": "It is ten past six. (6:10)",
+          "text_c": "It is ten past ten. (10:10)",
+          "audio_a": "assets/audio/a_3_t_1_a.mp3",
+          "audio_b": "assets/audio/a_3_t_1_b.mp3",
+          "audio_c": "assets/audio/a_3_t_1_c.mp3"
+        },
+        {
+          "id": "a_3_b_2",
+          "text_a": "It is quarter past four. ( 4:15)",
+          "text_b": "It is quarter past six. (6:15)",
+          "text_c": "It is quarter past ten. (10:15)",
+          "audio_a": "assets/audio/a_3_t_2_a.mp3",
+          "audio_b": "assets/audio/a_3_t_2_b.mp3",
+          "audio_c": "assets/audio/a_3_t_2_c.mp3"
+        },
+        {
+          "id": "a_3_b_3",
+          "text_a": "It is half past four. (4:30)",
+          "text_b": "It is half past six. (6:30)",
+          "text_c": "It is half past ten. (10:30)",
+          "audio_a": "assets/audio/a_3_t_3_a.mp3",
+          "audio_b": "assets/audio/a_3_t_3_b.mp3",
+          "audio_c": "assets/audio/a_3_t_3_c.mp3"
+        },
+        {
+          "id": "a_3_b_4",
+          "text_a": "It is twenty-five to five. (4:35)",
+          "text_b": "It is twenty-five to seven. (6:35)",
+          "text_c": "It is twenty-five to eleven. (10:35)",
+          "audio_a": "assets/audio/a_3_t_4_a.mp3",
+          "audio_b": "assets/audio/a_3_t_4_b.mp3",
+          "audio_c": "assets/audio/a_3_t_4_c.mp3"
+        },
+        {
+          "id": "a_3_b_5",
+          "text_a": "It is quarter to five. (4:45)",
+          "text_b": "It is quarter to seven. (6:45)",
+          "text_c": "It is quarter to eleven. (10:45)",
+          "audio_a": "assets/audio/a_3_t_5_a.mp3",
+          "audio_b": "assets/audio/a_3_t_5_b.mp3",
+          "audio_c": "assets/audio/a_3_t_5_c.mp3"
+        }
+      ],
+      "activity_a": [
+        {
+          "id": "c_1",
+          "img": "assets/img/a_3_c_1.png",
+          "keyword": "It’s half past eight."
+        },
+        {
+          "id": "c_2",
+          "img": "assets/img/a_3_c_2.png",
+          "keyword": "It’s twenty minutes past twelve."
+        },
+        {
+          "id": "c_3",
+          "img": "assets/img/a_3_c_3.png",
+          "keyword": "It’s a quarter to three."
+        },
+        {
+          "id": "c_4",
+          "img": "assets/img/a_3_c_4.png",
+          "keyword": "It’s ten past six."
+        },
+        {
+          "id": "c_5",
+          "img": "assets/img/a_3_c_5.png",
+          "keyword": "It’s five to seven."
+        },
+        {
+          "id": "c_6",
+          "img": "assets/img/a_3_c_6.png",
+          "keyword": "It’s twenty-five to nine."
+        }
+      ]
+    }
+  },
+  "activity_4": {
+    "type": "LISTENING-2",
+    "instructions": {
+      "activity_a": {
+        "text": "Listen to the audio which will be played twice and click on the correct answer. It is very important that you read the questions before you listen to the recording.\nදෙවරක් වාදනය වන පටිගත කිරීමට සවන් දී නිවැරදි පිළිතුර මත ක්ලික් කරන්න. පටිගත කිරීමට සවන් දීමට පෙර, ප්‍රශ්න කියවීම ඉතා වැදගත් වේ.\nபதிவை இரண்டு முறை கேட்பீர்கள், அதைக் கேட்டு சரியான பதிலைக் கிளிக் செய்யவும். நீங்கள் பதிவைக் கேட்பதற்கு முன்னதாகவே கேள்விகளை வாசிப்பது மிகவும் அவசியமாகும்.",
+        "audio": "assets/audio/a_4_i_a.mp3"
+      },
+      "activity_b": {
+        "text": "Listen.\nகேளுங்கள்.\nසවන් දෙන්න.",
+        "audio": "assets/audio/a_2_i_b.mp3"
+      },
+      "activity_c": {
+        "text": "Listen and repeat.\nසවන් දී වාක්‍ය නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+        "audio": "assets/audio/a_2_i_c.mp3"
+      }
+    },
+    "content": {
+      "activity_a": {
+        "audio": "assets/audio/a_4_l_1.mp3",
+        "Questions": [
+          {
+            "id": "l_4_1",
+            "question": "What time does the orientation session start?",
+            "answer": "At twenty-five to ten.",
+            "options": [
+              "At twenty past ten.",
+              "At half past nine.",
+              "At twenty-five to ten."
+            ]
+          },
+          {
+            "id": "l_4_2",
+            "question": "What is the technician doing at one of the workstations?",
+            "answer": "Examining the cables with a diagnostic tool.",
+            "options": [
+              "Examining the cables with a diagnostic tool.",
+              "Replacing the old server.",
+              "Installing software updates on the laptops."
+            ]
+          },
+          {
+            "id": "l_4_4",
+            "question": "What is Shenali working on?",
+            "answer": "Setting up a firewall on a virtual machine.",
+            "options": [
+              "Setting up a firewall on a virtual machine.",
+              "Configuring a router for internet access.",
+              "Updating the picture generating software on a laptop."
+            ]
+          },
+          {
+            "id": "l_4_3",
+            "question": "What are Anjali and Mohamad  doing in the back of the lab?",
+            "answer": "Recording system errors for troubleshooting.",
+            "options": [
+              "Recording system errors for troubleshooting.",
+              "Repairing faulty cables.",
+              "Calibrating the network switch."
+            ]
+          },
+          {
+            "id": "l_4_5",
+            "question": "What does the instructor do while walking around the room?",
+            "answer": "Observes the tasks and offers advice.",
+            "options": [
+              "Observes the tasks and offers advice.",
+              "Collects feedback forms from students.",
+              "Reads instructions aloud from the manual."
+            ]
+          }
+        ]
+      },
+      "activity_b": [
+        {
+          "id": "n_4_1",
+          "text": "The new group of ICT trainees is in the computer laboratory this morning.",
+          "audio": "assets/audio/a_4_n_1.mp3"
+        },
+        {
+          "id": "n_4_2",
+          "text": "It is nine thirty five.",
+          "audio": "assets/audio/a_4_n_2.mp3"
+        },
+        {
+          "id": "n_4_3",
+          "text": "The supervisor has just commenced the orientation session.",
+          "audio": "assets/audio/a_4_n_3.mp3"
+        },
+        {
+          "id": "n_4_4",
+          "text": "He is explaining the rules for handling expensive hardware and the importance of maintaining proper ventilation for the servers.",
+          "audio": "assets/audio/a_4_n_4.mp3"
+        },
+        {
+          "id": "n_4_5",
+          "text": "The trainees are listening attentively.",
+          "audio": "assets/audio/a_4_n_5.mp3"
+        },
+        {
+          "id": "n_4_6",
+          "text": "At one of the workstations, a technician is configuring a network switch and checking the cables with a diagnostic tool.",
+          "audio": "assets/audio/a_4_n_6.mp3"
+        },
+        {
+          "id": "n_4_7",
+          "text": "Near the large screen, two students are installing updated software on a set of laptops.",
+          "audio": "assets/audio/a_4_n_7.mp3"
+        },
+        {
+          "id": "n_4_18",
+          "text": "Their desks are cluttered with power cords, flash drives, and manuals.",
+          "audio": "assets/audio/a_4_n_8.mp3"
+        },
+        {
+          "id": "n_4_9",
+          "text": "Opposite them, Shenali is setting up a firewall on a virtual machine, while a junior trainee is reading the instructions aloud from the online documentation.",
+          "audio": "assets/audio/a_4_n_9.mp3"
+        },
+        {
+          "id": "n_4_10",
+          "text": "In the back of the lab, Anjali and Mohamad are testing a new software application and recording system errors for troubleshooting.",
+          "audio": "assets/audio/a_4_n_10.mp3"
+        },
+        {
+          "id": "n_4_11",
+          "text": "The instructor walks around the room, observing the tasks and offering advice on how to optimize performance.",
+          "audio": "assets/audio/a_4_n_11.mp3"
+        },
+        {
+          "id": "n_4_12",
+          "text": "Everyone is occupied, and the laboratory is filled with the quiet hum of machines.",
+          "audio": "assets/audio/a_4_n_12.mp3"
+        },
+        {
+          "id": "n_4_13",
+          "text": "The trainees understand that careful attention to procedures and safety can prevent costly mistakes in the ICT environment.",
+          "audio": "assets/audio/a_4_n_13.mp3"
+        }
+      ],
+      "activity_c": [
+        {
+          "id": "r_4_1",
+          "text": "The new group of ICT trainees is in the computer laboratory this morning.",
+          "audio": "assets/audio/a_4_n_1.mp3"
+        },
+        {
+          "id": "r_4_2",
+          "text": "It is nine thirty five.",
+          "audio": "assets/audio/a_4_n_2.mp3"
+        },
+        {
+          "id": "r_4_3",
+          "text": "The supervisor has just commenced the orientation session.",
+          "audio": "assets/audio/a_4_n_3.mp3"
+        },
+        {
+          "id": "r_4_4",
+          "text": "He is explaining the rules for handling expensive hardware and the importance of maintaining proper ventilation for the servers.",
+          "audio": "assets/audio/a_4_n_4.mp3"
+        },
+        {
+          "id": "r_4_5",
+          "text": "The trainees are listening attentively.",
+          "audio": "assets/audio/a_4_n_5.mp3"
+        },
+        {
+          "id": "r_4_6",
+          "text": "At one of the workstations, a technician is configuring a network switch and checking the cables with a diagnostic tool.",
+          "audio": "assets/audio/a_4_n_6.mp3"
+        },
+        {
+          "id": "r_4_7",
+          "text": "Near the large screen, two students are installing updated software on a set of laptops.",
+          "audio": "assets/audio/a_4_n_7.mp3"
+        },
+        {
+          "id": "r_4_18",
+          "text": "Their desks are cluttered with power cords, flash drives, and manuals.",
+          "audio": "assets/audio/a_4_n_8.mp3"
+        },
+        {
+          "id": "r_4_9",
+          "text": "Opposite them, Shenali is setting up a firewall on a virtual machine, while a junior trainee is reading the instructions aloud from the online documentation.",
+          "audio": "assets/audio/a_4_n_9.mp3"
+        },
+        {
+          "id": "r_4_10",
+          "text": "In the back of the lab, Anjali and Mohamad are testing a new software application and recording system errors for troubleshooting.",
+          "audio": "assets/audio/a_4_n_10.mp3"
+        },
+        {
+          "id": "r_4_11",
+          "text": "The instructor walks around the room, observing the tasks and offering advice on how to optimize performance.",
+          "audio": "assets/audio/a_4_n_11.mp3"
+        },
+        {
+          "id": "r_4_12",
+          "text": "Everyone is occupied, and the laboratory is filled with the quiet hum of machines.",
+          "audio": "assets/audio/a_4_n_12.mp3"
+        },
+        {
+          "id": "r_4_13",
+          "text": "The trainees understand that careful attention to procedures and safety can prevent costly mistakes in the ICT environment.",
+          "audio": "assets/audio/a_4_n_13.mp3"
+        }
+      ]
+    }
+  },
+  "activity_5": {
+    "type": "VIDEOS",
+    "instrctions": {
+      "instrction_a": {
+        "text": "Watch this video to help you better understand today’s lesson.\nඅද පාඩම හොඳින් අවබෝධ කර ගැනීමට මෙම වීඩියෝව බලන්න.\nஇன்றைய பாடத்தை நன்றாக புரிந்துகொள்ள இந்த வீடியோவைப் பாருங்கள்.",
+        "audio": "assets/audio/a_5_i_a.mp3"
+      },
+      "instruction_b": {
+        "text": "These steps will help you to learn English from this video.\nමෙම වීඩියෝවෙන් ඉංග්‍රීසි ඉගෙන ගැනීමට මෙම පියවර ඔබට උපකාරී වනු ඇත.\nஇந்த வீடியோவிலிருந்து ஆங்கிலம் கற்க இந்த படிகள் உங்களுக்கு உதவும்.",
+        "steps": [
+          "Watch the video twice.\nමේ වීඩියෝ එක දෙවරක් බලන්න.\nவீடியோவை இரண்டு முறைப் பாருங்கள்.",
+          "Learn new words using Google Translate.\nGoogle පරිවර්තකය භාවිතයෙන් නව වචන ඉගෙන ගන්න.\nகூகுள் ட்ரான்ஸ்லேட் பயன்படுத்தி புதிய சொற்களைக் கற்றுக்கொள்ளுங்கள்.",
+          "Listen and repeat.\nසවන් දී නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+          "Read along. පිටපත සමඟ කියවන්න. ஒரே நேரத்தில் வாசியுங்கள்."
+        ],
+        "audio": "assets/audio/a_5_i_b.mp3"
+      },
+      "instrction_c": {
+        "text": "Watch the video.\nවීඩියෝව බලන්න.\nவீடியோவைப் பாருங்கள்.",
+        "audio": "assets/audio/a_5_i_c.mp3"
+      }
+    },
+    "content": [
+      {
+        "id": "v_1",
+        "audio": "assets/videos/1A.mp4",
+        "instrction": "instrction_a"
+      },
+      {
+        "id": "v_2",
+        "audio": "assets/videos/2B.mp4",
+        "instrction": "instrction_c"
+      }
+    ]
+  }
+}

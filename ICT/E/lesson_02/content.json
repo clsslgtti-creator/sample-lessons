@@ -1,0 +1,623 @@
+{
+  "meta": {
+    "lesson_no": 2,
+    "level": "Elementary",
+    "section": "ICT",
+    "prepared_by": "Colombo Language School"
+  },
+  "activity_1": {
+    "type": "PRONUNCIATION",
+    "focus": "Long /iː/",
+    "instructions": {
+      "activity_1_a": {
+        "text": "Listen.\nසවන් දෙන්න.\nகேளுங்கள்.",
+        "audio": "assets/audio/a_2_i_b.mp3"
+      },
+      "activity_1_b": {
+        "text": "Listen and repeat.\nසවන් දී වචන නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+        "audio": "assets/audio/a_2_i_c.mp3"
+      },
+      "activity_1_c": {
+        "text": "Listen.\nසවන් දෙන්න.\nகேளுங்கள்.",
+        "audio": "assets/audio/a_2_i_b.mp3"
+      },
+      "activity_1_d": {
+        "text": "Listen and repeat.\nසවන් දී වාක්‍ය නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+        "audio": "assets/audio/a_2_i_c.mp3"
+      },
+      "activity_1_e": {
+        "text": "Read along.\nපිටපත සමඟ කියවන්න.\nஒரே நேரத்தில் வாசியுங்கள்.",
+        "audio": "assets/audio/a_2_i_d.mp3"
+      }
+    },
+    "content": [
+      {
+        "id": "p_1",
+        "word_text": "scr'ee'n",
+        "word_audio": "assets/audio/a_1_p_1_a.mp3",
+        "sentence_text": " The computer scr'ee'n is too wide.",
+        "sentence_audio": "assets/audio/a_1_p_1_b.mp3",
+        "image": "assets/img/a_1_p_1.jpg"
+      },
+      {
+        "id": "p_2",
+        "word_text": "k'ey'board",
+        "word_audio": "assets/audio/a_1_p_2_a.mp3",
+        "sentence_text": "Type this word on the k'ey'board.",
+        "sentence_audio": "assets/audio/a_1_p_2_b.mp3",
+        "image": "assets/img/a_1_p_2.png"
+      },
+      {
+        "id": "p_3",
+        "word_text": "'e'mail",
+        "word_audio": "assets/audio/a_1_p_3_a.mp3",
+        "sentence_text": "Send me an 'e'mail today.  ",
+        "sentence_audio": "assets/audio/a_1_p_3_b.mp3",
+        "image": "assets/img/a_1_p_3.jpg"
+      },
+      {
+        "id": "p_4",
+        "word_text": "del'e'te",
+        "word_audio": "assets/audio/a_1_p_4_a.mp3",
+        "sentence_text": "Del'e'ting these files is risky. ",
+        "sentence_audio": "assets/audio/a_1_p_4_b.mp3",
+        "image": "assets/img/a_1_p_4.png"
+      }
+    ]
+  },
+  "activity_2": {
+    "type": "SBS-3",
+    "focus": "Verb ‘to be’ ,preposition ‘in’, ‘too’",
+    "instructions": {
+      "example": {
+        "text": "Listen to the model dialogues.\n ආදර්ශ සංවාදවලට සවන් දෙන්න.\nமாதிரி உரையாடல்களை கேளுங்கள்.",
+        "audio": "assets/audio/a_2_i_ex.mp3"
+      },
+      "activity_2_a": {
+        "text": "Match the words with the pictures.\nපින්තූර සමඟ වචන ගලපන්න.\nசொற்களைப் படங்களுடன் பொருத்துங்கள்.",
+        "audio": "assets/audio/a_2_i_a.mp3"
+      },
+      "activity_2_b": {
+        "text": "Listen.\nகேளுங்கள்.\nසවන් දෙන්න.",
+        "audio": "assets/audio/a_2_i_b.mp3"
+      },
+      "activity_2_c": {
+        "text": "Listen and repeat.\nසවන් දී වාක්‍ය නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+        "audio": "assets/audio/a_2_i_c.mp3"
+      },
+      "activity_2_d": {
+        "text": "Read along.\nපිටපත සමඟ කියවන්න.\nஒரே நேரத்தில் வாசியுங்கள்.",
+        "audio": "assets/audio/a_2_i_d.mp3"
+      },
+      "activity_2_e": {
+        "text": "Listen to each question, use the pause to answer it, then compare your response with the model answer.\nසෑම ප්‍රශ්නයකටම සවන් දෙන්න, පිළිතුරු දීමට විරාමය භාවිතා කරන්න, ඉන්පසු ඔබේ පිළිතුර ආදර්ශ පිළිතුර සමඟ සසඳන්න.\nஒவ்வொரு கேள்வியையும் கவனமாகக் கேட்டு, இடைநிறுத்தத்தின் போது பதிலளிக்கவும், அதன் பிறகு உங்கள் பதிலை மாதிரிப் பதிலுடன் ஒப்பிட்டுப் பார்க்கவும்.",
+        "audio": "assets/audio/a_2_i_e.mp3"
+      }
+    },
+    "tables": [
+      [
+        ["Where", "am", "I?"],
+        [null, "is", "he?"],
+        [null, null, "she?"],
+        [null, null, "it?"],
+        [null, "are", "we?"],
+        [null, null, "you?"],
+        [null, null, "they?"]
+      ],
+      [
+        ["I am", "I'm", "in the kitchen."],
+        ["He is", "He's", null],
+        ["She is", "She's", null],
+        ["It is", "It's", null],
+        ["We are", "We're", null],
+        ["You are", "You're", null],
+        ["They are", "They're", null]
+      ]
+    ],
+    "example_dialogues": [
+      {
+        "id": "e_1",
+        "img": "assets/img/a_2_ex_1.jpeg",
+        "text_a": "Where is the textbook?",
+        "text_b": " It is in the drawer.",
+        "audio_a": "assets/audio/a_2_ex_1_a.mp3",
+        "audio_b": "assets/audio/a_2_ex_1_b.mp3"
+      },
+      {
+        "id": "e_2",
+        "img": "assets/img/a_2_ex_2.png",
+        "text_a": "Where is the pen?",
+        "text_b": " It is in the pencil case.",
+        "audio_a": "assets/audio/a_2_ex_2_a.mp3",
+        "audio_b": "assets/audio/a_2_ex_2_b.mp3"
+      },
+      {
+        "id": "e_3",
+        "img": "assets/img/a_2_ex_3.png",
+        "text_a": "Where is the manager?",
+        "text_b": "He is in the office.",
+        "audio_a": "assets/audio/a_2_ex_3_a.mp3",
+        "audio_b": "assets/audio/a_2_ex_3_b.mp3"
+      }
+    ],
+    "dialogues": [
+      {
+        "id": "d_1",
+        "img": "assets/img/a_2_d_1.png",
+        "text_a": "Where is the faulty desktop computer?",
+        "text_b": "It is in the electrical department maintenance workshop.",
+        "audio_a": "assets/audio/a_2_d_1_a.mp3",
+        "audio_b": "assets/audio/a_2_d_1_b.mp3",
+        "keyword": "maintenance workshop"
+      },
+      {
+        "id": "d_2",
+        "img": "assets/img/a_2_d_2.png",
+        "text_a": "Where is the network router?",
+        "text_b": "It is in the wooden chest of drawers.",
+        "audio_a": "assets/audio/a_2_d_2_a.mp3",
+        "audio_b": "assets/audio/a_2_d_2_b.mp3",
+        "keyword": "wooden chest of drawers"
+      },
+      {
+        "id": "d_3",
+        "img": "assets/img/a_2_d_3.png",
+        "text_a": "Where are the backup hard drives?",
+        "text_b": "They are in the new data storage room.",
+        "audio_a": "assets/audio/a_2_d_3_a.mp3",
+        "audio_b": "assets/audio/a_2_d_3_b.mp3",
+        "keyword": "data storage room"
+      },
+      {
+        "id": "d_4",
+        "img": "assets/img/a_2_d_4.jpeg",
+        "text_a": "Where are the diagnostic cables?",
+        "text_b": "They are in the brown leather bag.",
+        "audio_a": "assets/audio/a_2_d_4_a.mp3",
+        "audio_b": "assets/audio/a_2_d_4_b.mp3",
+        "keyword": "brown leather bag"
+      },
+      {
+        "id": "d_5",
+        "img": "assets/img/a_2_d_5.jpeg",
+        "text_a": "Where is the ICT supervisor?",
+        "text_b": "He is in the recently opened multimedia section.",
+        "audio_a": "assets/audio/a_2_d_5_a.mp3",
+        "audio_b": "assets/audio/a_2_d_5_b.mp3",
+        "keyword": "multimedia section"
+      },
+      {
+        "id": "d_6",
+        "img": "assets/img/a_2_d_6.png",
+        "text_a": "Where are the new headphones?",
+        "text_b": "They are in the blue cardboard box.",
+        "audio_a": "assets/audio/a_2_d_6_a.mp3",
+        "audio_b": "assets/audio/a_2_d_6_b.mp3",
+        "keyword": "blue cardboard box"
+      }
+    ]
+  },
+  "activity_3": {
+    "type": "INTERACTIVE-2",
+    "instructions": {
+      "activity_1_a": {
+        "text": "Choose the correct answer.\n නිවැරදි පිළිතුර තෝරන්න.\n சரியான பதிலைத் தேர்ந்தெடுக்கவும்.",
+        "audio": "assets/audio/a_3_i_b.mp3"
+      }
+    },
+    "content": {
+      "activity_a": {
+        "bg_image": "assets/img/game/bg-5.jpg",
+        "examples": [
+          {
+            "id": "e_1",
+            "sentence": "The correct network speed for the local server is 800–900 Mbps. The network speed of this server is 950 Mbps.\n\n The network speed of this server is ………………….",
+            "audio": "assets/audio/a_3_ex_1.mp3",
+            "options": ["too fast", "correct", "too slow"],
+            "answer": "too fast",
+            "image": "assets/img/a_3_a_ex_1.jpeg"
+          }
+        ],
+        "content": [
+          {
+            "id": "g_1",
+            "sentence": "The safe operating temperature of the server room is 20–25 degrees Celsius. The temperature in this server room is 28 degrees Celsius.\n\n The temperature in this server room is ………………….",
+            "audio": "assets/audio/a_3_g_1.mp3",
+            "options": ["too low", "correct", "too high"],
+            "answer": "too high",
+            "image": "assets/img/a_3_a_g_1.jpeg"
+          },
+          {
+            "id": "g_2",
+            "sentence": "The correct voltage for the power supply unit is 230 volts. The voltage in this PSU is 240 volts.\n\n The voltage in this PSU is ………………….",
+            "audio": "assets/audio/a_3_g_2.mp3",
+            "options": ["too high", "correct", "too low"],
+            "answer": "too high",
+            "image": "assets/img/a_3_a_g_2.png"
+          },
+          {
+            "id": "g_3",
+            "sentence": "The acceptable latency for network connections is 10–20 milliseconds. The latency in this connection is 8 milliseconds.\n\n The latency in this connection is ………………….",
+            "audio": "assets/audio/a_3_g_3.mp3",
+            "options": ["too low", "correct", "too high"],
+            "answer": "too low",
+            "image": "assets/img/a_3_a_g_3.jpeg"
+          },
+          {
+            "id": "g_4",
+            "sentence": "The standard backup frequency for the database is once every 24 hours. The current backup interval is once every 48 hours.\n\n The backup interval is ………………….",
+            "audio": "assets/audio/a_3_g_4.mp3",
+            "options": ["too long", "correct", "too short"],
+            "answer": "too long",
+            "image": "assets/img/a_3_a_g_4.png"
+          },
+          {
+            "id": "g_5",
+            "sentence": "The ideal CPU utilization for this server is 40–60 percent. The CPU utilization of this server is 75 percent.\n\n The CPU utilization of this server is ………………….",
+            "audio": "assets/audio/a_3_g_5.mp3",
+            "options": ["too low", "correct", "too high"],
+            "answer": "too high",
+            "image": "assets/img/a_3_a_g_5.png"
+          },
+          {
+            "id": "g_6",
+            "sentence": "The safe humidity level for ICT equipment is 40–50 percent. The humidity in the server room is 30 percent.\n\n The humidity in the server room is ………………….",
+            "audio": "assets/audio/a_3_g_6.mp3",
+            "options": ["too low", "correct", "too high"],
+            "answer": "too low",
+            "image": "assets/img/a_3_a_g_6.png"
+          },
+          {
+            "id": "g_7",
+            "sentence": "The recommended length of a patch cable is less than 100 centimeters. The length of this patch cable is 120 centimeters.\n\n This patch cable is ………………….",
+            "audio": "assets/audio/a_3_g_7.mp3",
+            "options": ["too long", "correct", "too short"],
+            "answer": "too long",
+            "image": "assets/img/a_3_a_g_7.jpeg"
+          },
+          {
+            "id": "g_8",
+            "sentence": "The standard capacity of the UPS for this lab is 5 kilovolt-amperes (kVA). The UPS in this lab is 4 kVA.\n\n The UPS in this lab is ………………….",
+            "audio": "assets/audio/a_3_g_8.mp3",
+            "options": ["too strong", "correct", "too weak"],
+            "answer": "too weak",
+            "image": "assets/img/a_3_a_g_8.jpeg"
+          },
+          {
+            "id": "g_9",
+            "sentence": "The correct disk usage level for safe operation is below 80 percent. The disk usage on this server is 90 percent.\n\n The disk usage on this server is ………………….",
+            "audio": "assets/audio/a_3_g_9.mp3",
+            "options": ["too low", "correct", "too high"],
+            "answer": "too high",
+            "image": "assets/img/a_3_a_g_9.png"
+          },
+          {
+            "id": "g_10",
+            "sentence": "The acceptable packet loss rate is below 1 percent. The packet loss rate in this network is 2 percent.\n\n The packet loss rate in this network is ………………….",
+            "audio": "assets/audio/a_3_g_10.mp3",
+            "options": ["too high", "correct", "too low"],
+            "answer": "too high",
+            "image": "assets/img/a_3_a_g_10.png"
+          }
+        ]
+      }
+    }
+  },
+  "activity_4": {
+    "type": "LISTENING-2",
+    "instructions": {
+      "activity_a": {
+        "text": "Listen to the audio which will be played twice and click on the correct answer. It is very important that you read the questions before you listen to the recording.\nදෙවරක් වාදනය වන පටිගත කිරීමට සවන් දී නිවැරදි පිළිතුර මත ක්ලික් කරන්න. පටිගත කිරීමට සවන් දීමට පෙර, ප්‍රශ්න කියවීම ඉතා වැදගත් වේ.\nபதிவை இரண்டு முறை கேட்பீர்கள், அதைக் கேட்டு சரியான பதிலைக் கிளிக் செய்யவும். நீங்கள் பதிவைக் கேட்பதற்கு முன்னதாகவே கேள்விகளை வாசிப்பது மிகவும் அவசியமாகும்.",
+        "audio": "assets/audio/a_4_i_a.mp3"
+      },
+      "activity_b": {
+        "text": "Listen.\nகேளுங்கள்.\nසවන් දෙන්න.",
+        "audio": "assets/audio/a_2_i_b.mp3"
+      },
+      "activity_c": {
+        "text": "Listen and repeat.\nසවන් දී වාක්‍ය නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+        "audio": "assets/audio/a_2_i_c.mp3"
+      },
+      "activity_d": {
+        "text": "Read along. පිටපත සමඟ කියවන්න. ஒரே நேரத்தில் வாசியுங்கள்.",
+        "audio": "assets/audio/a_2_i_d.mp3"
+      }
+    },
+    "content": {
+      "activity_a": {
+        "audio": "assets/audio/a_4_l_1.mp3",
+        "Questions": [
+          {
+            "id": "l_4_1",
+            "question": "What is the temperature of the server rack?",
+            "answer": "25 degrees Celsius",
+            "options": [
+              "20 degrees Celsius",
+              "25 degrees Celsius",
+              "30 degrees Celsius"
+            ]
+          },
+          {
+            "id": "l_4_2",
+            "question": "What is the highest safe temperature range?",
+            "answer": "25 degrees Celsius",
+            "options": [
+              "20 degrees Celsius",
+              "25 degrees Celsius",
+              "30 degrees Celsius"
+            ]
+          },
+          {
+            "id": "l_4_3",
+            "question": "What is the voltage of the power supply?",
+            "answer": "240 volts",
+            "options": ["220 volts", "230 volts", "240 volts"]
+          },
+          {
+            "id": "l_4_4",
+            "question": "What is the actual reading of the network speed?",
+            "answer": "900 Mbps",
+            "options": ["850 Mbps", "900 Mbps", "950 Mbps"]
+          },
+          {
+            "id": "l_4_5",
+            "question": "Where is the ICT logbook kept?",
+            "answer": "In the server room",
+            "options": [
+              "In the computer lab",
+              "In the network cabinet",
+              "In the server room"
+            ]
+          }
+        ]
+      },
+      "activity_b": [
+        {
+          "id": "n_4_1",
+          "text": "I am checking the temperature of the server rack.",
+          "audio": "assets/audio/a_4_n_1.mp3"
+        },
+        {
+          "id": "n_4_2",
+          "text": "I am checking the voltage of the power supply.",
+          "audio": "assets/audio/a_4_n_2.mp3"
+        },
+        {
+          "id": "n_4_3",
+          "text": "I am checking the speed of the network connection.",
+          "audio": "assets/audio/a_4_n_3.mp3"
+        },
+        {
+          "id": "n_4_4",
+          "text": "I am checking the storage capacity of the hard drive.",
+          "audio": "assets/audio/a_4_n_4.mp3"
+        },
+        {
+          "id": "n_4_5",
+          "text": "I am checking the security of the firewall.",
+          "audio": "assets/audio/a_4_n_5.mp3"
+        },
+        {
+          "id": "n_4_6",
+          "text": "The server rack is about 25 degrees Celsius. The server rack is about 2 degrees too hot.",
+          "audio": "assets/audio/a_4_n_6.mp3"
+        },
+        {
+          "id": "n_4_7",
+          "text": "The voltage is about 230 volts. The voltage is about 10 volts too high.",
+          "audio": "assets/audio/a_4_n_7.mp3"
+        },
+        {
+          "id": "n_4_8",
+          "text": "The network connection is about 850 Mbps. The network connection is about 50 Mbps too high.",
+          "audio": "assets/audio/a_4_n_8.mp3"
+        },
+        {
+          "id": "n_4_9",
+          "text": "The storage capacity is about 1 terabyte. The storage capacity is about 200 gigabytes too small.",
+          "audio": "assets/audio/a_4_n_9.mp3"
+        },
+        {
+          "id": "n_4_10",
+          "text": "The firewall is about 90 percent secure. The firewall is about 5 percent too weak.",
+          "audio": "assets/audio/a_4_n_10.mp3"
+        },
+        {
+          "id": "n_4_11",
+          "text": "The data cable is about 5 millimetres. The data cable is about 1 millimetre too wide.",
+          "audio": "assets/audio/a_4_n_11.mp3"
+        },
+        {
+          "id": "n_4_12",
+          "text": "The patch cord is about 2 metres. The patch cord is about 0.5 metres too short.",
+          "audio": "assets/audio/a_4_n_12.mp3"
+        },
+        {
+          "id": "n_4_13",
+          "text": "The UPS load is about 60 percent. The UPS load is about 10 percent too high.",
+          "audio": "assets/audio/a_4_n_13.mp3"
+        },
+        {
+          "id": "n_4_14",
+          "text": "The required router capacity is about 200 users. This router has a capacity of about 50 users, which is too low.  ",
+          "audio": "assets/audio/a_4_n_14.mp3"
+        }
+      ],
+      "activity_c": [
+        {
+          "id": "n_4_1",
+          "text": "I am checking the temperature of the server rack.",
+          "audio": "assets/audio/a_4_n_1.mp3"
+        },
+        {
+          "id": "n_4_2",
+          "text": "I am checking the voltage of the power supply.",
+          "audio": "assets/audio/a_4_n_2.mp3"
+        },
+        {
+          "id": "n_4_3",
+          "text": "I am checking the speed of the network connection.",
+          "audio": "assets/audio/a_4_n_3.mp3"
+        },
+        {
+          "id": "n_4_4",
+          "text": "I am checking the storage capacity of the hard drive.",
+          "audio": "assets/audio/a_4_n_4.mp3"
+        },
+        {
+          "id": "n_4_5",
+          "text": "I am checking the security of the firewall.",
+          "audio": "assets/audio/a_4_n_5.mp3"
+        },
+        {
+          "id": "n_4_6",
+          "text": "The server rack is about 25 degrees Celsius. The server rack is about 2 degrees too hot.",
+          "audio": "assets/audio/a_4_n_6.mp3"
+        },
+        {
+          "id": "n_4_7",
+          "text": "The voltage is about 230 volts. The voltage is about 10 volts too high.",
+          "audio": "assets/audio/a_4_n_7.mp3"
+        },
+        {
+          "id": "n_4_8",
+          "text": "The network connection is about 850 Mbps. The network connection is about 50 Mbps too high.",
+          "audio": "assets/audio/a_4_n_8.mp3"
+        },
+        {
+          "id": "n_4_9",
+          "text": "The storage capacity is about 1 terabyte. The storage capacity is about 200 gigabytes too small.",
+          "audio": "assets/audio/a_4_n_9.mp3"
+        },
+        {
+          "id": "n_4_10",
+          "text": "The firewall is about 90 percent secure. The firewall is about 5 percent too weak.",
+          "audio": "assets/audio/a_4_n_10.mp3"
+        },
+        {
+          "id": "n_4_11",
+          "text": "The data cable is about 5 millimetres. The data cable is about 1 millimetre too wide.",
+          "audio": "assets/audio/a_4_n_11.mp3"
+        },
+        {
+          "id": "n_4_12",
+          "text": "The patch cord is about 2 metres. The patch cord is about 0.5 metres too short.",
+          "audio": "assets/audio/a_4_n_12.mp3"
+        },
+        {
+          "id": "n_4_13",
+          "text": "The UPS load is about 60 percent. The UPS load is about 10 percent too high.",
+          "audio": "assets/audio/a_4_n_13.mp3"
+        },
+        {
+          "id": "n_4_14",
+          "text": "The required router capacity is about 200 users. This router has a capacity of about 50 users, which is too low.  ",
+          "audio": "assets/audio/a_4_n_14.mp3"
+        }
+      ],
+      "activity_d": [
+        {
+          "id": "n_4_1",
+          "text": "I am checking the temperature of the server rack.",
+          "audio": "assets/audio/a_4_n_1.mp3"
+        },
+        {
+          "id": "n_4_2",
+          "text": "I am checking the voltage of the power supply.",
+          "audio": "assets/audio/a_4_n_2.mp3"
+        },
+        {
+          "id": "n_4_3",
+          "text": "I am checking the speed of the network connection.",
+          "audio": "assets/audio/a_4_n_3.mp3"
+        },
+        {
+          "id": "n_4_4",
+          "text": "I am checking the storage capacity of the hard drive.",
+          "audio": "assets/audio/a_4_n_4.mp3"
+        },
+        {
+          "id": "n_4_5",
+          "text": "I am checking the security of the firewall.",
+          "audio": "assets/audio/a_4_n_5.mp3"
+        },
+        {
+          "id": "n_4_6",
+          "text": "The server rack is about 25 degrees Celsius. The server rack is about 2 degrees too hot.",
+          "audio": "assets/audio/a_4_n_6.mp3"
+        },
+        {
+          "id": "n_4_7",
+          "text": "The voltage is about 230 volts. The voltage is about 10 volts too high.",
+          "audio": "assets/audio/a_4_n_7.mp3"
+        },
+        {
+          "id": "n_4_8",
+          "text": "The network connection is about 850 Mbps. The network connection is about 50 Mbps too high.",
+          "audio": "assets/audio/a_4_n_8.mp3"
+        },
+        {
+          "id": "n_4_9",
+          "text": "The storage capacity is about 1 terabyte. The storage capacity is about 200 gigabytes too small.",
+          "audio": "assets/audio/a_4_n_9.mp3"
+        },
+        {
+          "id": "n_4_10",
+          "text": "The firewall is about 90 percent secure. The firewall is about 5 percent too weak.",
+          "audio": "assets/audio/a_4_n_10.mp3"
+        },
+        {
+          "id": "n_4_11",
+          "text": "The data cable is about 5 millimetres. The data cable is about 1 millimetre too wide.",
+          "audio": "assets/audio/a_4_n_11.mp3"
+        },
+        {
+          "id": "n_4_12",
+          "text": "The patch cord is about 2 metres. The patch cord is about 0.5 metres too short.",
+          "audio": "assets/audio/a_4_n_12.mp3"
+        },
+        {
+          "id": "n_4_13",
+          "text": "The UPS load is about 60 percent. The UPS load is about 10 percent too high.",
+          "audio": "assets/audio/a_4_n_13.mp3"
+        },
+        {
+          "id": "n_4_14",
+          "text": "The required router capacity is about 200 users. This router has a capacity of about 50 users, which is too low.  ",
+          "audio": "assets/audio/a_4_n_14.mp3"
+        }
+      ]
+    }
+  },
+  "activity_5": {
+    "type": "VIDEOS",
+    "instrctions": {
+      "instrction_a": {
+        "text": "Watch this video to help you better understand today’s lesson.\nඅද පාඩම හොඳින් අවබෝධ කර ගැනීමට මෙම වීඩියෝව බලන්න.\nஇன்றைய பாடத்தை நன்றாக புரிந்துகொள்ள இந்த வீடியோவைப் பாருங்கள்.",
+        "audio": "assets/audio/a_5_i_a.mp3"
+      },
+      "instruction_b": {
+        "text": "These steps will help you to learn English from this video.\nමෙම වීඩියෝවෙන් ඉංග්‍රීසි ඉගෙන ගැනීමට මෙම පියවර ඔබට උපකාරී වනු ඇත.\nஇந்த வீடியோவிலிருந்து ஆங்கிலம் கற்க இந்த படிகள் உங்களுக்கு உதவும்.",
+        "steps": [
+          "Watch the video twice.\nමේ වීඩියෝ එක දෙවරක් බලන්න.\nவீடியோவை இரண்டு முறைப் பாருங்கள்.",
+          "Learn new words using Google Translate.\nGoogle පරිවර්තකය භාවිතයෙන් නව වචන ඉගෙන ගන්න.\nகூகுள் ட்ரான்ஸ்லேட் பயன்படுத்தி புதிய சொற்களைக் கற்றுக்கொள்ளுங்கள்.",
+          "Listen and repeat.\nසවන් දී නැවත කියන්න.\nகேட்டு மீண்டும் சொல்லுங்கள்.",
+          "Read along. පිටපත සමඟ කියවන්න. ஒரே நேரத்தில் வாசியுங்கள்."
+        ],
+        "audio": "assets/audio/a_5_i_b.mp3"
+      }
+    },
+    "content": [
+      {
+        "id": "v_1",
+        "audio": "assets/videos/1A.mp4",
+        "instrction": "instrction_b"
+      },
+      {
+        "id": "v_2",
+        "audio": "assets/videos/2B.mp4",
+        "instrction": "instrction_a"
+      }
+    ]
+  }
+}
